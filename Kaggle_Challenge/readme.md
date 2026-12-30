@@ -136,6 +136,10 @@ If you want to study a specific model, please contact the author directly on Kag
 Participants who want to open-source their model can send it to **pieeg@pieeg.com**,
 and we will add it here with their permission.
 
+**Open-source solutions shared by participants:**
+
+- [Vedant](https://github.com/Vedant-Singhal/aura-emg-gesture-recognition): live model, training code and an analysis of the offline-to-live gap (12th live, 14th on the Kaggle private leaderboard)
+
 ---
 
 **PiEEG** · [pieeg.com](https://pieeg.com) · pieeg@pieeg.com
